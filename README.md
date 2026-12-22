@@ -2,7 +2,7 @@
 
 A small C library for bit-manipulation.
 
-`byte` provides an easy way to work with bits in C.
+`byte` provides an easy way to work with bits in C without the use of standard libraries.
 
 The library allows programs to:
 
